@@ -8,6 +8,10 @@ This project demonstrates real-world backend architecture, cloud database integr
 
 ---
 
+### 🖼️ Application Preview
+
+![Workflow Atelier UI](./assets/img.png)
+
 ## ✨ Key Features
 
 - 🧠 Create custom AI workflows  
